@@ -7,7 +7,7 @@
 
 - Pairing-code requests wait for the WhatsApp Noise handshake to finish (`connectionReady`), so custom 8-char pairing codes are not lost
 - Android phone browser identity by default (`Browsers.androidPhone` = Chrome / Android 15) for view-once media compatibility
-- Bot tuning: `syncFullHistory: false`, keep-alive 20s, faster timeouts/retries, 15-min signal/user-device caches, latest WA Web version
+- Bot tuning: `syncFullHistory: false`, keep-alive 20s, faster timeouts/retries, 15-min signal/user-device caches, latest WA Web version (2.3000.1056505293, fetched live - ahead of Redx's 2.3000.1054670094)
 - LID helpers on the socket: `getLIDForPN()` / `getPNForLID()`, plus a faster mutex-guarded LID mapping store that only refreshes sessions for new/changed mappings
 - Newsletter helpers: `newsletterJidFromInvite()` (accepts a full `whatsapp.com/channel/...` link), tolerant WMex JSON parsing, better newsletter metadata parsing
 - Status helpers: `readStatus()` / `reactToStatus()` with the status author as participant

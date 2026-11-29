@@ -1,7 +1,7 @@
 {
   "name": "baileys",
   "type": "module",
-  "version": "7.0.0-rc16-vortex.1",
+  "version": "7.0.0-rc17-vortex.1",
   "description": "VORTEX BAILEYS - a clean fork of the Baileys WhatsApp Web library, maintained by AbdulRaheem (AR PRIME). Based on the official WhiskeySockets/Baileys with the full Redx feature set ported and audited.",
   "keywords": [
     "whatsapp",
